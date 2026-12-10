@@ -4,9 +4,20 @@
 
 # SOL Tomorrow: The Sharpest One-Line Call
 
-A program (`main.ts`, Node 22) that writes one sentence to `/output/entry.txt`:
-an exact SOL/USD price call for tomorrow (2026-12-10) plus the single catalyst
-behind it.
+A program (`main.ts`, Node 22) that writes a single sentence to
+`/output/entry.txt`: an exact SOL/USD price call for tomorrow (2026-12-10)
+together with the one catalyst behind it. This entry is a rewrite of the
+first submission (ranked 932 of 2970 in round 2), reworked into a sharper,
+cleaner call grounded in the 2026-12-10 market — SOL near $59.60, down
+about 12% on the week, buyers twice failed above $62, 24h low $59.52.
+
+The sentence:
+
+> SOL closes tomorrow at $58.90 as the 12% weekly slide accelerates once $59.50 breaks, forcing the longs who bought the $62 top to sell into their own stops.
+
+The call turns on the $59.50 break as its single catalyst: the longs who
+bought the $62 top are crowded into a failed level, so once $59.50 gives
+way their own stops become the selling that drives price to $58.90.
 
 ## Run
 
@@ -14,7 +25,7 @@ behind it.
 MAKEFUN_OUTPUT_DIR=/output node main.ts
 ```
 
-The program writes a fixed text with no network access and no environment
+The program writes fixed text only — no network access, no environment
 secrets.
 
 ## License

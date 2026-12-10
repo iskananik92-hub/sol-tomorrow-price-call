@@ -1,0 +1,11 @@
+# Build and submission artefacts — never committed to the entry repo.
+# Kit download and unpacked kit:
+kit.tar.gz
+kit-unpacked/
+# Recorded-session and bundle artefacts produced by the harness:
+prompt-build.txt
+prompt-scheduled.txt
+bundle.tar.gz
+muse-usage.jsonl
+# Local program output:
+output/
